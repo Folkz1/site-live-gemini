@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GuyFolkz | A Máquina de Vendas Autônoma</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="logo">GUYFOLKZ</div>
+            <h1>A MÁQUINA DE VENDAS <span class="highlight">AUTÔNOMA</span></h1>
+            <p class="subtitle">n8n + Gemini + MySQL. O fim do atendimento humano.</p>
+        </header>
+
+        <!-- Live Demo Section -->
+        <main class="demo-section">
+            <div class="demo-container">
+                <!-- Left: Voice Interface -->
+                <div class="voice-interface">
+                    <div class="status-indicator" id="status-indicator">PRONTO PARA INICIAR</div>
+                    <div class="visualizer" id="visualizer">
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                    </div>
+                    <button id="mic-btn" class="mic-btn">
+                        <svg viewBox="0 0 24 24" width="32" height="32" fill="currentColor">
+                            <path d="M12 14c1.66 0 3-1.34 3-3V5c0-1.66-1.34-3-3-3S9 3.66 9 5v6c0 1.66 1.34 3 3 3z" />
+                            <path
+                                d="M17 11c0 2.76-2.24 5-5 5s-5-2.24-5-5H5c0 3.53 2.61 6.43 6 6.92V21h2v-3.08c3.39-.49 6-3.39 6-6.92h-2z" />
+                        </svg>
+                    </button>
+                    <p class="instruction">Clique para conectar e começar a conversa</p>
+                </div>
+
+                <!-- Right: Live Logs -->
+                <div class="live-logs">
+                    <div class="log-header">
+                        <span class="dot"></span> SYSTEM LOGS
+                    </div>
+                    <div class="log-content" id="log-content">
+                        <div class="log-entry system">[SYSTEM] Initializing GuyFolkz Agent...</div>
+                        <div class="log-entry system">[SYSTEM] Connected to n8n Workflow Engine.</div>
+                        <div class="log-entry system">[SYSTEM] Database Connection: ACTIVE (MySQL).</div>
+                        <div class="log-entry system">[SYSTEM] Voice Module: READY (Google Gemini).</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- CTA Section -->
+        <footer class="cta-section">
+            <h2>Pare de perder dinheiro com atendimento lento.</h2>
+            <a href="https://wa.me/5548999999999?text=Vi%20a%20demo%20do%20GuyFolkz%20e%20quero%20escalar"
+                target="_blank" class="cta-btn">
+                APLICAR PARA CONSULTORIA
+            </a>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
